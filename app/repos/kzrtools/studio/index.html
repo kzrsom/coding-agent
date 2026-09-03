@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio — Orbit</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: 'var(--color-primary)',
+            ink: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            panel: 'var(--color-surface)',
+            canvas: 'var(--color-bg)'
+          },
+          borderRadius: {
+            app: 'var(--radius)'
+          }
+        }
+      }
+    }
+
+  </script>
+</head>
+
+<body>
+  <nav class="border-b border-white/10 bg-[var(--color-bg)]/90 px-6 py-4">
+    <div class="mx-auto flex max-w-7xl items-center justify-between"><a href="/" class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-lg bg-[var(--color-primary)] font-bold">◈</span><span class="font-semibold">orbit<span class="text-[var(--color-primary)]">.</span></span></a>
+      <div class="flex items-center gap-5 text-sm"><a href="/library" class="text-[var(--color-muted)] hover:text-[var(--color-text)]">Library</a><a href="/ai" class="text-[var(--color-muted)] hover:text-[var(--color-text)]">AI lab</a>
+        <div class="h-8 w-8 rounded-full bg-purple-500/20 text-center leading-8 text-xs text-purple-200">JD</div>
+      </div>
+    </div>
+  </nav>
+  <main class="mx-auto max-w-7xl px-6 py-8 lg:px-8">
+    <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-sm text-[var(--color-primary)]">WORKSPACE / UNTITLED PROJECT</p>
+        <h1 class="mt-2 font-heading text-3xl font-semibold tracking-tight">Studio</h1>
+      </div>
+      <div class="flex gap-3"><button id="importBtn" class="rounded-xl border border-white/10 bg-white/[.05] px-4 py-2.5 text-sm font-semibold">＋ Import media</button><input id="fileInput" type="file" class="hidden" multiple accept="audio/*,video/*,image/*"><button class="rounded-xl bg-[var(--color-primary)] px-4 py-2.5 text-sm font-semibold text-[var(--color-primary-contrast)]">Export project</button></div>
+    </div>
+    <div class="grid gap-5 lg:grid-cols-[1fr_330px]">
+      <section class="overflow-hidden rounded-app border border-white/10 bg-[var(--color-surface)]">
+        <div class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+          <div class="flex gap-5 text-sm"><button class="border-b-2 border-[var(--color-primary)] pb-3 font-semibold">Player</button><button class="text-[var(--color-muted)]">Timeline</button></div><span class="rounded-md bg-white/[.06] px-2 py-1 text-xs text-[var(--color-muted)]">16:9 · 1080p</span>
+        </div>
+        <div class="grid min-h-[370px] place-items-center bg-black/30 p-7">
+          <div class="text-center">
+            <div class="mx-auto mb-5 grid h-20 w-20 place-items-center rounded-full bg-white/10 text-3xl">▶</div>
+            <p id="emptyTitle" class="font-medium">Drop a file to start creating</p>
+            <p class="mt-2 text-sm text-[var(--color-muted)]">or import video, audio, or an image</p>
+          </div>
+        </div>
+        <div class="border-t border-white/10 px-5 py-4">
+          <div class="mb-3 flex justify-between text-xs text-[var(--color-muted)]"><span>00:00</span><span>00:00</span></div><input type="range" class="range-purple w-full" value="0">
+          <div class="mt-5 flex items-center justify-center gap-5 text-lg"><button>↶</button><button class="grid h-11 w-11 place-items-center rounded-full bg-[var(--color-primary)] text-base">▶</button><button>↷</button></div>
+        </div>
+      </section>
+      <aside class="space-y-5">
+        <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5">
+          <h2 class="font-semibold">Quick tools</h2>
+          <div class="mt-4 grid grid-cols-2 gap-2"><button class="rounded-xl border border-white/10 bg-white/[.03] p-4 text-left text-sm"><span class="text-xl">✂</span><br><span class="mt-2 inline-block">Trim</span></button><button class="rounded-xl border border-white/10 bg-white/[.03] p-4 text-left text-sm"><span class="text-xl">⌗</span><br><span class="mt-2 inline-block">Crop</span></button><button class="rounded-xl border border-white/10 bg-white/[.03] p-4 text-left text-sm"><span class="text-xl">↯</span><br><span class="mt-2 inline-block">Enhance</span></button><button class="rounded-xl border border-white/10 bg-white/[.03] p-4 text-left text-sm"><span class="text-xl">⇄</span><br><span class="mt-2 inline-block">Convert</span></button></div>
+        </div>
+        <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">Stream a URL</h2><span class="text-xs text-emerald-300">Online</span>
+          </div>
+          <p class="mt-2 text-sm leading-6 text-[var(--color-muted)]">Paste a media URL to play it without saving locally.</p>
+          <div class="mt-4 flex gap-2"><input class="min-w-0 flex-1 rounded-xl border border-white/10 bg-black/20 px-3 py-2.5 text-sm outline-none focus:border-[var(--color-primary)]" placeholder="Paste media URL"><button class="rounded-xl bg-white/10 px-3 text-sm">Load</button></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script>
+    const input = document.getElementById('fileInput');
+    document.getElementById('importBtn').onclick = () => input.click();
+    input.onchange = () => {
+      if (input.files.length) {
+        document.getElementById('emptyTitle').textContent = input.files.length + ' file' + (input.files.length > 1 ? 's' : '') + ' ready to edit';
+        localStorage.setItem('orbitLastImport', input.files[0].name);
+      }
+    };
+
+  </script>
+</body>
+
+</html>

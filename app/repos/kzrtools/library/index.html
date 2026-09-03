@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library — Orbit</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: 'var(--color-primary)',
+            ink: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            panel: 'var(--color-surface)',
+            canvas: 'var(--color-bg')
+        },
+        borderRadius: {
+          app: 'var(--radius)'
+        }
+      }
+    }
+    }
+
+  </script>
+</head>
+
+<body>
+  <nav class="border-b border-white/10 px-6 py-4">
+    <div class="mx-auto flex max-w-7xl items-center justify-between"><a href="/" class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-lg bg-[var(--color-primary)] font-bold">◈</span><span class="font-semibold">orbit<span class="text-[var(--color-primary)]">.</span></span></a><a href="/studio" class="rounded-full bg-[var(--color-primary)] px-4 py-2 text-sm font-semibold">Open studio</a></div>
+  </nav>
+  <main class="mx-auto max-w-7xl px-6 py-10 lg:px-8">
+    <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-sm text-[var(--color-primary)]">YOUR MEDIA</p>
+        <h1 class="mt-2 font-heading text-4xl font-semibold tracking-tight">Library</h1>
+        <p class="mt-3 text-[var(--color-muted)]">Everything you import and create, in one calm place.</p>
+      </div>
+      <div class="flex rounded-xl border border-white/10 bg-[var(--color-surface)] p-1 text-sm"><button class="rounded-lg bg-white/10 px-4 py-2">All media</button><button class="px-4 py-2 text-[var(--color-muted)]">Favorites</button></div>
+    </div>
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="group rounded-app border border-dashed border-white/20 bg-white/[.02] p-5">
+        <div class="grid aspect-video place-items-center rounded-xl bg-[var(--color-primary)]/10 text-3xl">＋</div>
+        <h3 class="mt-4 font-semibold">Import files</h3>
+        <p class="mt-1 text-sm text-[var(--color-muted)]">Add local audio, video, or images.</p><a href="/studio" class="mt-4 inline-block text-sm font-semibold text-[var(--color-primary)]">Go to studio →</a>
+      </div>
+      <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-4">
+        <div class="grid aspect-video place-items-center rounded-xl bg-gradient-to-br from-purple-950 to-indigo-900 text-4xl">◒</div>
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="font-medium">Untitled project</h3>
+            <p class="mt-1 text-xs text-[var(--color-muted)]">Project · Edited just now</p>
+          </div><button class="text-[var(--color-muted)]">•••</button>
+        </div>
+      </div>
+      <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-4">
+        <div class="grid aspect-video place-items-center rounded-xl bg-gradient-to-br from-amber-950 to-rose-900 text-4xl">♫</div>
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="font-medium">Morning concept</h3>
+            <p class="mt-1 text-xs text-[var(--color-muted)]">Audio · 04:32</p>
+          </div><button class="text-[var(--color-muted)]">•••</button>
+        </div>
+      </div>
+      <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-4">
+        <div class="grid aspect-video place-items-center rounded-xl bg-gradient-to-br from-cyan-950 to-slate-900 text-4xl">▧</div>
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="font-medium">Cover study</h3>
+            <p class="mt-1 text-xs text-[var(--color-muted)]">Image · PNG</p>
+          </div><button class="text-[var(--color-muted)]">•••</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Orbit — Creative media workspace</title>
+        <link rel="stylesheet" href="/theme.css">
+        <script src="https://cdn.tailwindcss.com">
+        </script>
+        <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: 'var(--color-primary)',
+            ink: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            panel: 'var(--color-surface)',
+            canvas: 'var(--color-bg)'
+          },
+          borderRadius: {
+            app: 'var(--radius)'
+          }
+        }
+      }
+    }
+        </script>
+    </head>
+    <body class="min-h-screen grid-bg">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
+            <a href="/" class="flex items-center gap-3"><span class="grid h-9 w-9 place-items-center rounded-xl bg-[var(--color-primary)] text-lg font-bold text-[var(--color-primary-contrast)]">◈</span><span class="font-heading text-lg font-semibold tracking-tight">orbit<span class="text-[var(--color-primary)]">.</span></span></a>
+            <div class="hidden items-center gap-7 text-sm text-[var(--color-muted)] md:flex">
+                <a href="/studio" class="transition hover:text-[var(--color-text)]">Studio</a><a href="/library" class="transition hover:text-[var(--color-text)]">Library</a><a href="/ai" class="transition hover:text-[var(--color-text)]">AI lab</a>
+            </div>
+            <a href="/studio" class="rounded-full bg-[var(--color-primary)] px-5 py-2.5 text-sm font-semibold text-[var(--color-primary-contrast)] shadow-lg shadow-purple-950/30">Open workspace <span class="ml-1">↗</span></a>
+        </nav>
+        <main>
+            <section class="mx-auto max-w-7xl px-6 pb-20 pt-16 lg:px-8 lg:pt-24">
+                <div class="max-w-4xl">
+                    <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[.04] px-3 py-1.5 text-xs text-[var(--color-muted)]">
+                        <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Your creative command center
+                    </div>
+                    <h1 class="font-heading text-5xl font-semibold leading-[1.04] tracking-[-.05em] sm:text-7xl">
+                        Every format.<br><span class="text-[var(--color-primary)]">One orbit.</span>
+                    </h1>
+                    <p class="mt-7 max-w-2xl text-lg leading-8 text-[var(--color-muted)]">
+                        Play, edit, convert, and create your media without hopping between tools. Keep local files private, stream from the web, and turn ideas into content with AI.
+                    </p>
+                    <div class="mt-9 flex flex-wrap gap-3">
+                        <a href="/studio" class="rounded-full bg-[var(--color-primary)] px-6 py-3.5 text-sm font-semibold text-[var(--color-primary-contrast)]">Start creating <span class="ml-2">→</span></a><a href="/ai" class="rounded-full border border-white/10 bg-white/[.04] px-6 py-3.5 text-sm font-semibold text-[var(--color-text)]">Explore AI lab</a>
+                    </div>
+                </div>
+                <div class="mt-20 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5 glow">
+                        <div class="mb-12 text-2xl">◉</div>
+                        <h3 class="font-semibold">Play anything</h3>
+                        <p class="mt-2 text-sm leading-6 text-[var(--color-muted)]">
+                            Video, audio, images, and live streams in one player.
+                        </p>
+                    </div>
+                    <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5 glow">
+                        <div class="mb-12 text-2xl text-emerald-300">⌁</div>
+                        <h3 class="font-semibold">Edit simply</h3>
+                        <p class="mt-2 text-sm leading-6 text-[var(--color-muted)]">
+                            Trim, crop, resize, enhance, and convert in a few clicks.
+                        </p>
+                    </div>
+                    <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5 glow">
+                        <div class="mb-12 text-2xl text-amber-300">✦</div>
+                        <h3 class="font-semibold">Generate with AI</h3>
+                        <p class="mt-2 text-sm leading-6 text-[var(--color-muted)]">
+                            Bring prompts to life with your connected AI account.
+                        </p>
+                    </div>
+                    <div class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5 glow">
+                        <div class="mb-12 text-2xl text-sky-300">▣</div>
+                        <h3 class="font-semibold">Your library</h3>
+                        <p class="mt-2 text-sm leading-6 text-[var(--color-muted)]">
+                            Organize everything locally, with sync when you need it.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="border-y border-white/10 bg-white/[.025]">
+                <div class="mx-auto flex max-w-7xl flex-col gap-6 px-6 py-8 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+                    <div>
+                        <p class="text-sm font-semibold">Made for a focused creative flow</p>
+                        <p class="mt-1 text-sm text-[var(--color-muted)]">
+                            No uploads required. Your local files stay in your browser.
+                        </p>
+                    </div>
+                    <a href="/library" class="text-sm font-semibold text-[var(--color-primary)]">See your library →</a>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

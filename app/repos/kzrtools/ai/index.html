@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Lab — Orbit</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: 'var(--color-primary)',
+            ink: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            panel: 'var(--color-surface)',
+            canvas: 'var(--color-bg')
+        },
+        borderRadius: {
+          app: 'var(--radius)'
+        }
+      }
+    }
+    }
+
+  </script>
+</head>
+
+<body class="grid-bg">
+  <nav class="border-b border-white/10 bg-[var(--color-bg)]/90 px-6 py-4">
+    <div class="mx-auto flex max-w-7xl items-center justify-between"><a href="/" class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-lg bg-[var(--color-primary)] font-bold">◈</span><span class="font-semibold">orbit<span class="text-[var(--color-primary)]">.</span></span></a>
+      <div class="flex gap-5 text-sm"><a href="/studio" class="text-[var(--color-muted)]">Studio</a><a href="/library" class="text-[var(--color-muted)]">Library</a></div>
+    </div>
+  </nav>
+  <main class="mx-auto max-w-6xl px-6 py-10 lg:px-8">
+    <div class="max-w-2xl">
+      <p class="text-sm text-[var(--color-primary)]">CREATE WITH INTENTION</p>
+      <h1 class="mt-2 font-heading text-4xl font-semibold tracking-tight sm:text-5xl">AI lab</h1>
+      <p class="mt-4 leading-7 text-[var(--color-muted)]">Describe a feeling, scene, or sound. Your connected AI account turns the prompt into a starting point you can refine in Studio.</p>
+    </div>
+    <div class="mt-10 grid gap-5 lg:grid-cols-[1fr_300px]">
+      <section class="rounded-app border border-white/10 bg-[var(--color-surface)] p-6">
+        <div class="flex flex-wrap gap-2"><button class="rounded-full bg-[var(--color-primary)] px-4 py-2 text-sm font-semibold">Image</button><button class="rounded-full border border-white/10 px-4 py-2 text-sm text-[var(--color-muted)]">Video</button><button class="rounded-full border border-white/10 px-4 py-2 text-sm text-[var(--color-muted)]">Music</button></div><label class="mt-8 block text-sm font-medium">Your creative direction</label><textarea class="mt-3 h-36 w-full resize-none rounded-app border border-white/10 bg-black/20 p-4 text-sm leading-6 outline-none focus:border-[var(--color-primary)]" placeholder="A quiet Japanese garden after rain, cinematic light, soft indigo and moss green..."></textarea>
+        <div class="mt-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div class="flex gap-2 text-xs text-[var(--color-muted)]"><span class="rounded-lg bg-white/[.05] px-3 py-2">16:9</span><span class="rounded-lg bg-white/[.05] px-3 py-2">Cinematic</span></div><button class="rounded-xl bg-[var(--color-primary)] px-5 py-3 text-sm font-semibold text-[var(--color-primary-contrast)]">✦ Generate concept</button>
+        </div>
+      </section>
+      <aside class="rounded-app border border-white/10 bg-[var(--color-surface)] p-5">
+        <div class="flex items-center gap-3">
+          <div class="grid h-10 w-10 place-items-center rounded-full bg-amber-400/15 text-amber-300">✦</div>
+          <div>
+            <h2 class="font-semibold">AI account</h2>
+            <p class="text-xs text-[var(--color-muted)]">Not connected</p>
+          </div>
+        </div>
+        <p class="mt-5 text-sm leading-6 text-[var(--color-muted)]">Connect your own provider account to use generation credits and keep control of your keys.</p><button class="mt-5 w-full rounded-xl border border-white/10 bg-white/[.05] px-4 py-3 text-sm font-semibold">Connect account</button>
+        <p class="mt-3 text-center text-xs text-[var(--color-muted)]">Your credentials are stored locally.</p>
+      </aside>
+    </div>
+    <div class="mt-8">
+      <div class="flex items-center justify-between">
+        <h2 class="font-semibold">Recent generations</h2><span class="text-sm text-[var(--color-muted)]">0 concepts</span>
+      </div>
+      <div class="mt-4 grid min-h-40 place-items-center rounded-app border border-dashed border-white/15 bg-white/[.02] text-center">
+        <div>
+          <div class="text-2xl">✧</div>
+          <p class="mt-2 text-sm text-[var(--color-muted)]">Your generated concepts will appear here.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
